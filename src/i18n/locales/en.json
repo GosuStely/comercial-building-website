@@ -1,0 +1,218 @@
+{
+  "common": {
+    "learnMore": "Learn more",
+    "requestQuote": "Request a quote",
+    "readMore": "Read more",
+    "sendRequest": "Send request",
+    "callNow": "Call now",
+    "freeConsultation": "Free consultation",
+    "viewCatalog": "Browse catalog",
+    "viewAllArticles": "View all articles",
+    "viewServices": "View services",
+    "connect": "Contact us",
+    "home": "Home",
+    "backToCatalog": "Back to catalog",
+    "skip": "Skip to main content",
+    "loading": "Loading...",
+    "years": "Years of experience",
+    "clients": "Satisfied clients",
+    "serviceTypes": "Service types",
+    "avgRating": "Average rating",
+    "commitment": "Quality commitment"
+  },
+  "nav": {
+    "home": "Home",
+    "catalog": "Catalog",
+    "about": "About us",
+    "blog": "Blog",
+    "contact": "Contact",
+    "connect": "Get in touch",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "switchLanguage": "Switch language"
+  },
+  "home": {
+    "hero": {
+      "badge": "Burgas leader since 1997",
+      "title": "Save on price, not on quality",
+      "subtitle": "Over 28 years of experience and 3,000+ satisfied clients. Manufacturing and installation of PVC and aluminum windows, winter gardens, pergolas, and sun protection systems.",
+      "cardTitle": "Complete package solutions",
+      "cardSub": "From consultation to installation and service",
+      "cardBadge": "Own manufacturing",
+      "floatRatingSub": "100+ reviews",
+      "floatWarranty": "Warranty",
+      "floatWarrantySub": "Lifetime support"
+    },
+    "services": {
+      "tag": "Our services",
+      "title": "Everything for your home",
+      "subtitle": "We offer a full range of interior and exterior solutions – from windows to winter gardens."
+    },
+    "process": {
+      "tag": "How we work",
+      "title": "Six easy steps to your dream result",
+      "subtitle": "A transparent process – from the first contact to installation and ongoing support."
+    },
+    "whyUs": {
+      "tag": "Why Solars-75",
+      "title": "Trust the industry leader",
+      "subtitle": "Founded in 1997 with a clear mission – high-quality solutions at competitive prices. Own manufacturing, individual approach, and lifetime support."
+    },
+    "testimonials": {
+      "tag": "Reviews",
+      "title": "What our clients say",
+      "subtitle": "Over 3,000 satisfied clients speak for themselves."
+    },
+    "blog": {
+      "tag": "Useful information",
+      "title": "From our blog",
+      "subtitle": "Tips, trends, and useful information from our specialists."
+    },
+    "cta": {
+      "title": "Ready for your project?",
+      "subtitle": "Contact us for a free consultation and personalized quote."
+    }
+  },
+  "catalog": {
+    "hero": {
+      "title": "Our Catalog",
+      "subtitle": "High-quality interior and exterior solutions – manufacturing and installation by Solars-75."
+    },
+    "filter": {
+      "all": "All",
+      "exterior": "Exterior",
+      "windows": "Windows & Doors",
+      "protection": "Protection",
+      "bathroom": "Bathroom"
+    },
+    "features": "Features",
+    "benefits": "Benefits",
+    "gallery": "Gallery",
+    "related": "Related products",
+    "cta": {
+      "title": "Didn't find what you need?",
+      "subtitle": "Contact us – we offer custom solutions for every project.",
+      "callNow": "Call now"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "About us",
+      "subtitle": "Over 28 years of manufacturing and installing high-quality windows and roofing systems in Burgas and across Bulgaria."
+    },
+    "intro": {
+      "tag": "Our story",
+      "title": "Over 28 years building trust",
+      "foundedYear": "Year of establishment",
+      "p1": "Solars-75 was founded in Burgas in 1997 with a clear mission – to offer high-quality solutions for windows and roofing systems at competitive prices.",
+      "p2": "We started with PVC and aluminum window manufacturing and installation. Over the years, we expanded our portfolio with innovative roofing systems, winter gardens, pergolas, verandas, and frameless glazing.",
+      "p3": "Today, we have our own manufacturing facility, an experienced team, and over 3,000 satisfied clients – from homes to restaurants and hotels across Bulgaria."
+    },
+    "mission": {
+      "tag": "Mission & vision",
+      "title": "Our mission",
+      "text": "To provide tailored solutions that meet each client's individual requirements at the optimal price-quality ratio. We aim to maintain a personal approach and innovate in winter gardens, roofing systems, and windows.",
+      "connect": "Contact us"
+    },
+    "advantages": {
+      "tag": "Why us",
+      "title": "Our advantages",
+      "subtitle": "What sets us apart and why 3,000+ clients trust us."
+    },
+    "stats": {
+      "tag": "By the numbers",
+      "title": "Our results speak for themselves"
+    },
+    "cta": {
+      "title": "Let's work together",
+      "subtitle": "Contact us for a free consultation and quote for your project."
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "Our Blog",
+      "subtitle": "Useful articles, tips, and trends in windows, winter gardens, and roofing systems."
+    },
+    "categories": "Categories",
+    "relatedServices": "Related services",
+    "consultTitle": "Free consultation",
+    "consultText": "Have questions? Contact our specialists – consultation is free!"
+  },
+  "contact": {
+    "hero": {
+      "title": "Contact us",
+      "subtitle": "We are ready to answer your questions and prepare a free personalized quote."
+    },
+    "quick": {
+      "call": "Call us",
+      "callDesc": "Speak directly with our specialists.",
+      "email": "Email us",
+      "emailDesc": "Send a request and we'll respond within 24 hours.",
+      "visit": "Visit us",
+      "visitDesc": "Visit our showroom and manufacturing facility."
+    },
+    "info": {
+      "tag": "Information",
+      "title": "How to contact us",
+      "subtitle": "You can reach us by phone, email, or by filling out the form. We respond quickly and offer free consultation.",
+      "phones": "Phone numbers",
+      "email": "Email",
+      "address": "Address",
+      "hours": "Working hours",
+      "hoursMon": "Mon–Fri: 09:00 – 18:00",
+      "hoursSat": "Saturday: 10:00 – 14:00",
+      "hoursSun": "Sunday: Closed",
+      "followUs": "Follow us"
+    },
+    "form": {
+      "title": "Send a request",
+      "subtitle": "Fill in the form and we will contact you within 24 hours.",
+      "name": "Your name",
+      "phone": "Phone number",
+      "email": "Email address",
+      "service": "Interested in",
+      "selectService": "-- Select a service --",
+      "message": "Message",
+      "messagePlaceholder": "Describe your project, dimensions, address, or other details...",
+      "send": "Send request",
+      "sending": "Sending...",
+      "success": "Sent successfully!",
+      "privacy": "Your data is protected and will not be shared with third parties.",
+      "errorName": "Please enter your name (min. 2 characters).",
+      "errorPhone": "Please enter a valid phone number.",
+      "errorEmail": "Please enter a valid email address.",
+      "services": {
+        "winterGarden": "Winter Garden / Veranda",
+        "pergola": "Pergola / Roofing system",
+        "pvc": "PVC Windows & Doors",
+        "aluminum": "Aluminum Windows & Doors",
+        "frameless": "Frameless glazing system",
+        "door": "Entry door",
+        "sunProtection": "Sun protection systems",
+        "shutters": "Security roller shutters",
+        "shower": "Shower cabin",
+        "mosquito": "Insect screens",
+        "other": "Other"
+      }
+    },
+    "map": {
+      "address": "3 Odrin St., Northern Industrial Zone, 8000 Burgas, Bulgaria",
+      "openInMaps": "Open in Google Maps"
+    },
+    "faq": {
+      "tag": "FAQ",
+      "title": "Have questions?",
+      "subtitle": "Answers to the most frequently asked questions from our clients."
+    }
+  },
+  "footer": {
+    "description": "Over 28 years of experience in manufacturing and installing high-quality windows, winter gardens, pergolas, and sun protection systems.",
+    "navigation": "Navigation",
+    "services": "Services",
+    "contacts": "Contacts",
+    "copyright": "© 2025 Solars-75. All rights reserved.",
+    "privacy": "Privacy policy",
+    "terms": "Terms of service",
+    "founded": "Since 1997"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "common": {
+    "learnMore": "Mehr erfahren",
+    "requestQuote": "Angebot anfragen",
+    "readMore": "Weiterlesen",
+    "sendRequest": "Anfrage senden",
+    "callNow": "Jetzt anrufen",
+    "freeConsultation": "Kostenlose Beratung",
+    "viewCatalog": "Katalog ansehen",
+    "viewAllArticles": "Alle Artikel anzeigen",
+    "viewServices": "Dienstleistungen ansehen",
+    "connect": "Kontakt aufnehmen",
+    "home": "Startseite",
+    "backToCatalog": "Zurück zum Katalog",
+    "skip": "Zum Hauptinhalt springen",
+    "loading": "Wird geladen...",
+    "years": "Jahre Erfahrung",
+    "clients": "Zufriedene Kunden",
+    "serviceTypes": "Dienstleistungsarten",
+    "avgRating": "Durchschnittsbewertung",
+    "commitment": "Qualitätsverpflichtung"
+  },
+  "nav": {
+    "home": "Startseite",
+    "catalog": "Katalog",
+    "about": "Über uns",
+    "blog": "Blog",
+    "contact": "Kontakt",
+    "connect": "Kontakt aufnehmen",
+    "openMenu": "Menü öffnen",
+    "closeMenu": "Menü schließen",
+    "switchLanguage": "Sprache wechseln"
+  },
+  "home": {
+    "hero": {
+      "badge": "Marktführer in Burgas seit 1997",
+      "title": "Sparen Sie am Preis, nicht an der Qualität",
+      "subtitle": "Über 28 Jahre Erfahrung und 3.000+ zufriedene Kunden. Herstellung und Montage von PVC- und Aluminiumfenstern, Wintergärten, Pergolen und Sonnenschutzsystemen.",
+      "cardTitle": "Komplettlösungen",
+      "cardSub": "Von der Beratung bis zur Montage und zum Service",
+      "cardBadge": "Eigene Produktion",
+      "floatRatingSub": "100+ Bewertungen",
+      "floatWarranty": "Garantie",
+      "floatWarrantySub": "Lebenslanger Support"
+    },
+    "services": {
+      "tag": "Unsere Dienstleistungen",
+      "title": "Alles für Ihr Zuhause",
+      "subtitle": "Wir bieten ein vollständiges Sortiment an Innen- und Außenlösungen – von Fenstern bis zu Wintergärten."
+    },
+    "process": {
+      "tag": "Wie wir arbeiten",
+      "title": "Sechs einfache Schritte zum Traumergebnis",
+      "subtitle": "Ein transparenter Prozess – vom ersten Kontakt bis zur Montage und dem laufenden Support."
+    },
+    "whyUs": {
+      "tag": "Warum Solars-75",
+      "title": "Vertrauen Sie dem Branchenführer",
+      "subtitle": "1997 mit einer klaren Mission gegründet – hochwertige Lösungen zu wettbewerbsfähigen Preisen. Eigene Produktion, individueller Ansatz und lebenslanger Support."
+    },
+    "testimonials": {
+      "tag": "Bewertungen",
+      "title": "Was unsere Kunden sagen",
+      "subtitle": "Über 3.000 zufriedene Kunden sprechen für sich."
+    },
+    "blog": {
+      "tag": "Nützliche Informationen",
+      "title": "Aus unserem Blog",
+      "subtitle": "Tipps, Trends und nützliche Informationen von unseren Spezialisten."
+    },
+    "cta": {
+      "title": "Bereit für Ihr Projekt?",
+      "subtitle": "Kontaktieren Sie uns für eine kostenlose Beratung und ein individuelles Angebot."
+    }
+  },
+  "catalog": {
+    "hero": {
+      "title": "Unser Katalog",
+      "subtitle": "Hochwertige Innen- und Außenlösungen – Herstellung und Montage von Solars-75."
+    },
+    "filter": {
+      "all": "Alle",
+      "exterior": "Außenbereich",
+      "windows": "Fenster & Türen",
+      "protection": "Schutz",
+      "bathroom": "Badezimmer"
+    },
+    "features": "Merkmale",
+    "benefits": "Vorteile",
+    "gallery": "Galerie",
+    "related": "Verwandte Produkte",
+    "cta": {
+      "title": "Nicht gefunden, was Sie suchen?",
+      "subtitle": "Kontaktieren Sie uns – wir bieten individuelle Lösungen für jedes Projekt.",
+      "callNow": "Jetzt anrufen"
+    }
+  },
+  "about": {
+    "hero": {
+      "title": "Über uns",
+      "subtitle": "Über 28 Jahre in der Herstellung und Montage hochwertiger Fenster und Dachsysteme in Burgas und ganz Bulgarien."
+    },
+    "intro": {
+      "tag": "Unsere Geschichte",
+      "title": "Über 28 Jahre Vertrauen aufbauen",
+      "foundedYear": "Gründungsjahr",
+      "p1": "Solars-75 wurde 1997 in Burgas mit einer klaren Mission gegründet – hochwertige Lösungen für Fenster und Dachsysteme zu wettbewerbsfähigen Preisen anzubieten.",
+      "p2": "Wir begannen mit der Herstellung und Montage von PVC- und Aluminiumfenstern. Im Laufe der Jahre erweiterten wir unser Portfolio um innovative Dachsysteme, Wintergärten, Pergolen, Veranden und rahmenlose Verglasung.",
+      "p3": "Heute verfügen wir über eine eigene Produktionsstätte, ein erfahrenes Team und über 3.000 zufriedene Kunden – von Wohnhäusern bis zu Restaurants und Hotels in ganz Bulgarien."
+    },
+    "mission": {
+      "tag": "Mission & Vision",
+      "title": "Unsere Mission",
+      "text": "Maßgeschneiderte Lösungen zu liefern, die den individuellen Anforderungen jedes Kunden bei einem optimalen Preis-Leistungs-Verhältnis entsprechen. Wir streben nach einem persönlichen Ansatz und Innovation in Wintergärten, Dachsystemen und Fenstern.",
+      "connect": "Kontakt aufnehmen"
+    },
+    "advantages": {
+      "tag": "Warum wir",
+      "title": "Unsere Vorteile",
+      "subtitle": "Was uns auszeichnet und warum 3.000+ Kunden uns vertrauen."
+    },
+    "stats": {
+      "tag": "In Zahlen",
+      "title": "Unsere Ergebnisse sprechen für sich"
+    },
+    "cta": {
+      "title": "Lassen Sie uns zusammenarbeiten",
+      "subtitle": "Kontaktieren Sie uns für eine kostenlose Beratung und ein Angebot für Ihr Projekt."
+    }
+  },
+  "blog": {
+    "hero": {
+      "title": "Unser Blog",
+      "subtitle": "Nützliche Artikel, Tipps und Trends im Bereich Fenster, Wintergärten und Dachsysteme."
+    },
+    "categories": "Kategorien",
+    "relatedServices": "Verwandte Dienstleistungen",
+    "consultTitle": "Kostenlose Beratung",
+    "consultText": "Haben Sie Fragen? Kontaktieren Sie unsere Spezialisten – die Beratung ist kostenlos!"
+  },
+  "contact": {
+    "hero": {
+      "title": "Kontaktieren Sie uns",
+      "subtitle": "Wir sind bereit, Ihre Fragen zu beantworten und ein kostenloses individuelles Angebot zu erstellen."
+    },
+    "quick": {
+      "call": "Rufen Sie an",
+      "callDesc": "Sprechen Sie direkt mit unseren Spezialisten.",
+      "email": "Schreiben Sie uns",
+      "emailDesc": "Senden Sie eine Anfrage und wir antworten innerhalb von 24 Stunden.",
+      "visit": "Besuchen Sie uns",
+      "visitDesc": "Besuchen Sie unser Showroom und unsere Produktionsstätte."
+    },
+    "info": {
+      "tag": "Informationen",
+      "title": "So erreichen Sie uns",
+      "subtitle": "Sie können uns per Telefon, E-Mail oder durch Ausfüllen des Formulars erreichen. Wir antworten schnell und bieten kostenlose Beratung an.",
+      "phones": "Telefonnummern",
+      "email": "E-Mail",
+      "address": "Adresse",
+      "hours": "Öffnungszeiten",
+      "hoursMon": "Mo–Fr: 09:00 – 18:00",
+      "hoursSat": "Samstag: 10:00 – 14:00",
+      "hoursSun": "Sonntag: Geschlossen",
+      "followUs": "Folgen Sie uns"
+    },
+    "form": {
+      "title": "Anfrage senden",
+      "subtitle": "Füllen Sie das Formular aus und wir melden uns innerhalb von 24 Stunden.",
+      "name": "Ihr Name",
+      "phone": "Telefonnummer",
+      "email": "E-Mail-Adresse",
+      "service": "Interesse an",
+      "selectService": "-- Dienstleistung auswählen --",
+      "message": "Nachricht",
+      "messagePlaceholder": "Beschreiben Sie Ihr Projekt, Abmessungen, Adresse oder andere Details...",
+      "send": "Anfrage senden",
+      "sending": "Wird gesendet...",
+      "success": "Erfolgreich gesendet!",
+      "privacy": "Ihre Daten sind geschützt und werden nicht an Dritte weitergegeben.",
+      "errorName": "Bitte geben Sie Ihren Namen ein (mind. 2 Zeichen).",
+      "errorPhone": "Bitte geben Sie eine gültige Telefonnummer ein.",
+      "errorEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "services": {
+        "winterGarden": "Wintergarten / Veranda",
+        "pergola": "Pergola / Dachsystem",
+        "pvc": "PVC-Fenster & Türen",
+        "aluminum": "Aluminiumfenster & Türen",
+        "frameless": "Rahmenloses Verglasung",
+        "door": "Eingangstür",
+        "sunProtection": "Sonnenschutzsysteme",
+        "shutters": "Sicherheitsrollläden",
+        "shower": "Duschkabine",
+        "mosquito": "Insektenschutzgitter",
+        "other": "Sonstiges"
+      }
+    },
+    "map": {
+      "address": "Odrin-Str. 3, Nördliche Industriezone, 8000 Burgas, Bulgarien",
+      "openInMaps": "In Google Maps öffnen"
+    },
+    "faq": {
+      "tag": "Häufige Fragen",
+      "title": "Haben Sie Fragen?",
+      "subtitle": "Antworten auf die häufigsten Fragen unserer Kunden."
+    }
+  },
+  "footer": {
+    "description": "Über 28 Jahre Erfahrung in der Herstellung und Montage hochwertiger Fenster, Wintergärten, Pergolen und Sonnenschutzsysteme.",
+    "navigation": "Navigation",
+    "services": "Dienstleistungen",
+    "contacts": "Kontakte",
+    "copyright": "© 2025 Solars-75. Alle Rechte vorbehalten.",
+    "privacy": "Datenschutzrichtlinie",
+    "terms": "Nutzungsbedingungen",
+    "founded": "Seit 1997"
+  }
+}
