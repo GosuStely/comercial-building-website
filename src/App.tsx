@@ -1,4 +1,4 @@
-import { HashRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
 import { useEffect, lazy, Suspense } from 'react'
 import { LanguageProvider } from './contexts/LanguageContext'
 import Navbar from './components/Navbar'
@@ -64,9 +64,9 @@ function AppContent() {
 export default function App() {
   return (
     <LanguageProvider>
-      <HashRouter>
+      <BrowserRouter>
         <AppContent />
-      </HashRouter>
+      </BrowserRouter>
     </LanguageProvider>
   )
 }
