@@ -1,1 +1,0 @@
-import{j as r}from"./index-CmZzCLz6.js";function d({children:e,light:o=!1}){return r.jsx("span",{className:`inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider border mb-4 ${o?"bg-gold/10 text-gold border-gold/30":"bg-gold/10 text-gold-dark border-gold/25"}`,children:e})}export{d as S};

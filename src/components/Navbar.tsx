@@ -25,7 +25,9 @@ export default function Navbar() {
     <>
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-          isTransparent ? 'py-5' : 'py-3.5 bg-navy/97 backdrop-blur-xl shadow-[0_4px_30px_rgba(0,0,0,0.3)]'
+          isTransparent
+            ? 'py-5'
+            : 'py-3 bg-navy backdrop-blur-xl shadow-[0_2px_24px_rgba(0,0,0,0.45)] border-b border-white/8'
         }`}
         style={{ backgroundColor: isTransparent ? 'transparent' : undefined }}
       >
@@ -38,11 +40,11 @@ export default function Navbar() {
             >
               ☀️
             </div>
-            <div className="flex flex-col leading-tight">
-              <span className="text-white font-extrabold text-[1.2rem] tracking-tight leading-none">
+            <div className="flex flex-col gap-[3px]">
+              <span className="text-white font-extrabold text-[1.15rem] tracking-tight leading-none">
                 Солар-75
               </span>
-              <span className="text-white/40 text-[0.65rem] uppercase tracking-widest font-normal">
+              <span className="text-gold/70 text-[0.6rem] uppercase tracking-[0.18em] font-medium leading-none">
                 {t('footer.founded')}
               </span>
             </div>
@@ -56,10 +58,12 @@ export default function Navbar() {
                 to={route.to}
                 end={route.to === '/'}
                 className={({ isActive }) =>
-                  `text-sm font-medium px-4 py-2 rounded-lg transition-all duration-200 ${
+                  `text-sm font-semibold px-4 py-2 rounded-lg transition-all duration-200 ${
                     isActive
-                      ? 'text-white bg-white/10'
-                      : 'text-white/75 hover:text-white hover:bg-white/8'
+                      ? 'text-white bg-white/12'
+                      : isTransparent
+                      ? 'text-white/80 hover:text-white hover:bg-white/10'
+                      : 'text-white hover:text-gold hover:bg-white/8'
                   }`
                 }
               >
